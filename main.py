@@ -4,10 +4,10 @@ class State(rx.State):
     count: int = 0
 
     def increment(self):
-        self.count += 1
+        self.count += 2
 
     def decrement(self):
-        self.count -= 1
+        self.count -= 2
 
 def index():
     return rx.hstack(
@@ -22,7 +22,7 @@ def index():
             color_scheme="grass",
             on_click=State.increment,
         ),
-        spacing="4",
+        spacing="6",
     )
 
 app = rx.App()
